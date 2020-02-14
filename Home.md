@@ -9,7 +9,7 @@
   ```
   git clone https://github.com/radon-h2020/winery && cd winery
   ```
-* [Optional] Build a Docker image based on your current working copy:
+* *[Optional]* Build a Docker image based on your current working copy:
   ```
   docker-compose build
   ```
