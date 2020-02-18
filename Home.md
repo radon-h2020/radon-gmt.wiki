@@ -9,7 +9,7 @@
   ```
   git clone https://github.com/radon-h2020/winery && cd winery
   ```
-* *[Optional]* Build a Docker image based on your current working copy:
+* **[Optional]** Build a Docker image based on your current working copy:
   ```
   docker-compose build
   ```
@@ -23,9 +23,9 @@
 
 Open a command prompt and execute the following command:
 
-> *NOTE:* Replace `<path_on_your_host>` with an empty directory path on your host system.
+> **NOTE:** Replace `<path_on_your_host>` with an empty directory path on your host system.
 
-> *NOTE:* Replace the value of variable `PUBLIC_HOSTNAME` with your host's public IP address.
+> **NOTE:** Replace the value of variable `PUBLIC_HOSTNAME` with your host's public IP address.
 
 ```
 docker run -it -p 8080:8080 \
