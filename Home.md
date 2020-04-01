@@ -34,5 +34,5 @@ docker run -it -p 8080:8080 \
   -e WINERY_REPOSITORY_PROVIDER=yaml \
   -e WINERY_REPOSITORY_URL=https://github.com/radon-h2020/radon-particles \
   -v <path_on_your_host>:/var/repository \
-  opentosca/radon-modeling-tool
+  radonconsortium/radon-gmt
 ```
